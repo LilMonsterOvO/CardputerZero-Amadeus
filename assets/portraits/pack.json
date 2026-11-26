@@ -1,0 +1,17 @@
+{
+  "name": "default",
+  "title": "Amadeus Kurisu (Built-in)",
+  "base": "avatar-kurisu.jpg",
+  "expressions": [
+    "neutral",
+    "shy",
+    "shy2",
+    "joy",
+    "smile1",
+    "smile2",
+    "anger",
+    "sadness",
+    "unhappy",
+    "surprise"
+  ]
+}

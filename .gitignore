@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+*.deb
+*.log
+cache/*
+!cache/.gitkeep
+assets/portraits/*
+!assets/portraits/.gitkeep
+!assets/portraits/pack.json
+assets/sounds/*
+!assets/sounds/.gitkeep
+assets/fonts/*
+!assets/fonts/.gitkeep
+.env
+*.local.json
+
+# Local agent workspace skills
+.agents/
